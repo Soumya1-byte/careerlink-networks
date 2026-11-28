@@ -1,0 +1,10 @@
+spring:
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/careerlink_job_test
+eureka:
+  client:
+    enabled: false
+profile:
+  service:
+    url: http://localhost:9999

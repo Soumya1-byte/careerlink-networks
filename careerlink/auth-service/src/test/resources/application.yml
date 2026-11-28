@@ -1,0 +1,14 @@
+spring:
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/careerlink_auth_test
+eureka:
+  client:
+    enabled: false
+security:
+  jwt:
+    secret: "01234567890123456789012345678901"
+    expiration-ms: 86400000
+app:
+  google:
+    client-id: ""

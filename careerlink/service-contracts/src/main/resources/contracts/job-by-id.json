@@ -1,0 +1,16 @@
+{
+  "method": "GET",
+  "path": "/api/jobs/job-1",
+  "response": {
+    "success": true,
+    "message": "Job details",
+    "data": {
+      "id": "job-1",
+      "recruiterId": "rec-1",
+      "status": "OPEN",
+      "applicationDeadline": "2026-12-31",
+      "title": "Backend Engineer",
+      "companyName": "CareerLink"
+    }
+  }
+}

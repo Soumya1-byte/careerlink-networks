@@ -1,0 +1,21 @@
+{
+  "method": "GET",
+  "path": "/api/profiles/candidate/c1",
+  "headers": {
+    "X-User-Id": "c1",
+    "X-User-Role": "CANDIDATE"
+  },
+  "response": {
+    "success": true,
+    "message": "Candidate profile",
+    "data": {
+      "userId": "c1",
+      "fullName": "Ada Lovelace",
+      "email": "ada@example.com",
+      "location": "Pune",
+      "skills": ["Java", "Spring"],
+      "experience": ["Acme"],
+      "resumeUrl": "https://files.example/resume.pdf"
+    }
+  }
+}
